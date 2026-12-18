@@ -72,3 +72,5 @@ Valkyrie is not affiliated with, endorsed by or sponsored by Alibaba/Qwen, Googl
 ## Licence
 
 Valkyrie is closed source, all rights reserved. Free to use during the beta.
+
+Legal and licences: see LEGAL_AND_LICENSES.md.
